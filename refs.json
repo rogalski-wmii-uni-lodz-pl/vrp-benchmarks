@@ -495,6 +495,16 @@
       "reference": "GPU local search on an Apple M4 Max (GLS-ILS + HGS route-import population, research code, Tobias Linke 2026); warm start from the published ISCT solution 91 / 44690.65 (28-aug-26)"
     }
   ],
+  "DENSO": [
+          {
+      "authors": "Akito Aichi, Akira Miki, Masaaki Hirose, Hirotaka Irie",
+      "reference": "DENSO Computed from scratch (no warm start)."
+    },
+          {
+      "authors": "Akito Aichi, Akira Miki, Masaaki Hirose, Hirotaka Irie",
+      "reference": "DENSO Obtained by re-optimization from the previously published solutions SCR (19-Dec-21, 6 / 26744.49) and NVIDIA (15-Jan-24, 6 / 26742.31)."
+    }
+  ],
   "Anonymous": [
     {
       "authors": "",

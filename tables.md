@@ -341,7 +341,7 @@ lc2_8_10 | 23 | [12226.4219](best_known_solutions/LiLim/2019-11-06/lc2_8_10.23_1
 instance | routes | distance | when | who | notes
 :---: | :---: | :---: | :---: | :---: | :---:
 lr1_8_1 | 80 | [39291.3198](best_known_solutions/LiLim/2018-04-06/lr1_8_1.80_39291.3198.txt) | 2018-04-06 | CVB | 
-lr1_8_2 | 59 | [34071.1897](best_known_solutions/LiLim/2024-02-02/lr1_8_2.59_34071.1897.txt) | 2024-02-02 | NVIDIA | 
+lr1_8_2 | 59 | [34064.8271](best_known_solutions/LiLim/2026-12-21/lr1_8_2.59_34064.8271.txt) | 2026-12-21 | DENSO | 
 lr1_8_3 | 44 | [29223.0998](best_known_solutions/LiLim/2024-02-02/lr1_8_3.44_29223.0998.txt) | 2024-02-02 | NVIDIA | 
 lr1_8_4 | 25 | [20675.6955](best_known_solutions/LiLim/2021-12-21/lr1_8_4.25_20675.6955.txt) | 2021-12-21 | SCR | 
 lr1_8_5 | 48 | [39809.6803](best_known_solutions/LiLim/2021-12-21/lr1_8_5.48_39809.6803.txt) | 2021-12-21 | SCR | 
@@ -439,7 +439,7 @@ lr2_10_4 | 8 | [26595.3914](best_known_solutions/LiLim/2021-04-26/lr2_10_4.8_265
 lr2_10_5 | 13 | [54951.1206](best_known_solutions/LiLim/2024-02-02/lr2_10_5.13_54951.1206.txt) | 2024-02-02 | NVIDIA | 
 lr2_10_6 | 11 | [46253.3748](best_known_solutions/LiLim/2021-12-21/lr2_10_6.11_46253.3748.txt) | 2021-12-21 | SCR | 
 lr2_10_7 | 8 | [39648.5445](best_known_solutions/LiLim/2021-12-21/lr2_10_7.8_39648.5445.txt) | 2021-12-21 | SCR | 
-lr2_10_8 | 6 | [26742.3089](best_known_solutions/LiLim/2024-02-02/lr2_10_8.6_26742.3089.txt) | 2024-02-02 | NVIDIA | 
+lr2_10_8 | 6 | [26732.0230](best_known_solutions/LiLim/2026-12-21/lr2_10_8.6_26732.0230.txt) | 2026-12-21 | DENSO | 
 lr2_10_9 | 12 | [50781.8317](best_known_solutions/LiLim/2023-02-22/lr2_10_9.12_50781.8317.txt) | 2023-02-22 | NVIDIA | 
 lr2_10_10 | 10 | [44888.9910](best_known_solutions/LiLim/2021-12-21/lr2_10_10.10_44888.9910.txt) | 2021-12-21 | SCR | 
 

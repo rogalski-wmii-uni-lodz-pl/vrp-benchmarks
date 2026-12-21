@@ -1,3 +1,8 @@
+## 2026-12-21 (2 new)
+### Li&Lim (2 new)
+#### DENSO (2 new):
+1. `lr1_8_2` from [34071.1897](best_known_solutions/LiLim/2024-02-02/lr1_8_2.59_34071.1897.txt) to [34064.8271](best_known_solutions/LiLim/2026-12-21/lr1_8_2.59_34064.8271.txt) after 1053 days, beating NVIDIA by -6.3626 (by -0.0187%).
+1. `lr2_10_8` from [26742.3089](best_known_solutions/LiLim/2024-02-02/lr2_10_8.6_26742.3089.txt) to [26732.023](best_known_solutions/LiLim/2026-12-21/lr2_10_8.6_26732.0230.txt) after 1053 days, beating NVIDIA by -10.2859 (by -0.0385%).
 ## 2026-10-24 (7 new)
 ### Gehring-Homberger (7 new)
 #### ISCT (7 new):
