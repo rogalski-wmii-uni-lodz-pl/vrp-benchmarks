@@ -1,3 +1,7 @@
+## 2026-12-24 (1 new)
+### Li&Lim (1 new)
+#### DENSO (1 new):
+1. `lr1_10_5` from [58](best_known_solutions/LiLim/2023-03-08/lr1_10_5.58_59053.6768.txt) to [57](best_known_solutions/LiLim/2026-12-24/lr1_10_5.57_63674.8675.txt) after 1387 days, beating NVIDIA by -1 (by -1.7241%).
 ## 2026-12-21 (2 new)
 ### Li&Lim (2 new)
 #### DENSO (2 new):
