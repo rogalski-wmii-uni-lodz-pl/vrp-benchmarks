@@ -1,3 +1,14 @@
+## 2026-12-27 (8 new)
+### Gehring-Homberger (8 new)
+#### B (8 new):
+1. `r1_6_4` from [15748.0681](best_known_solutions/GehringHomberger/2021-12-20/r1_6_4.54_15748.0681.txt) to [15747.7909](best_known_solutions/GehringHomberger/2026-12-27/r1_6_4.54_15747.7909.txt) after 1833 days, beating SCR by -0.2772 (by -0.0018%).
+1. `r1_8_6` from [30906.9045](best_known_solutions/GehringHomberger/2021-12-20/r1_8_6.72_30906.9045.txt) to [30896.5357](best_known_solutions/GehringHomberger/2026-12-27/r1_8_6.72_30896.5357.txt) after 1833 days, beating SCR by -10.3688 (by -0.0335%).
+1. `r1_8_8` from [27643.3782](best_known_solutions/GehringHomberger/2021-12-20/r1_8_8.72_27643.3782.txt) to [27637.795](best_known_solutions/GehringHomberger/2026-12-27/r1_8_8.72_27637.7950.txt) after 1833 days, beating SCR by -5.5832 (by -0.0202%).
+1. `rc1_8_1` from [30464.6542](best_known_solutions/GehringHomberger/2019-08-29/rc1_8_1.72_30464.6542.txt) to [30451.4741](best_known_solutions/GehringHomberger/2026-12-27/rc1_8_1.72_30451.4741.txt) after 2677 days, beating SCR by -13.1801 (by -0.0433%).
+1. `r1_10_3` from [44689.1882](best_known_solutions/GehringHomberger/2026-10-23/r1_10_3.91_44689.1882.txt) to [44688.6828](best_known_solutions/GehringHomberger/2026-12-27/r1_10_3.91_44688.6828.txt) after 65 days, beating TL by -0.5054 (by -0.0011%).
+1. `r1_10_5` from [50442.3074](best_known_solutions/GehringHomberger/2026-10-24/r1_10_5.91_50442.3074.txt) to [50432.1114](best_known_solutions/GehringHomberger/2026-12-27/r1_10_5.91_50432.1114.txt) after 64 days, beating ISCT by -10.196 (by -0.0202%).
+1. `r1_10_7` from [43969.4836](best_known_solutions/GehringHomberger/2026-10-24/r1_10_7.91_43969.4836.txt) to [43969.1712](best_known_solutions/GehringHomberger/2026-12-27/r1_10_7.91_43969.1712.txt) after 64 days, beating ISCT by -0.3124 (by -0.0007%).
+1. `r1_10_8` from [42288.0404](best_known_solutions/GehringHomberger/2026-10-24/r1_10_8.91_42288.0404.txt) to [42286.5919](best_known_solutions/GehringHomberger/2026-12-27/r1_10_8.91_42286.5919.txt) after 64 days, beating ISCT by -1.4485 (by -0.0034%).
 ## 2026-12-24 (1 new)
 ### Li&Lim (1 new)
 #### DENSO (1 new):

@@ -1,5 +1,5 @@
 {
-  "B": [
+  "OB": [
     {
       "authors": "O. Bräysy",
       "reference": "\"A Reactive Variable Neighborhood Search Algorithm for the Vehicle Routing Problem with Time Windows,\" Working Paper, University of Vaasa, Finland, 2001."
@@ -504,6 +504,12 @@
       "authors": "Akito Aichi, Akira Miki, Masaaki Hirose, Hirotaka Irie",
       "reference": "DENSO Obtained by re-optimization from the previously published solutions SCR (19-Dec-21, 6 / 26744.49) and NVIDIA (15-Jan-24, 6 / 26742.31)."
     }
+  ],
+  "B": [
+      {
+      "authors": "Miroslaw Blocho",
+      "reference": "M. Blocho, \"SPAREX: Soft-Capacity Population Annealing with Recombination and Exact Regions for the VRPTW\", in preparation, 2027."
+      }
   ],
   "Anonymous": [
     {
