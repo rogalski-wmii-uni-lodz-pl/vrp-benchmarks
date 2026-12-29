@@ -259,7 +259,7 @@ LiLim,800,lr1_8_1,2018-04-06,80,39291.3198,CVB,CVB,best_known_solutions/LiLim/20
 LiLim,800,lr1_8_2,2026-12-21,59,34064.8271,DENSO,DENSO,best_known_solutions/LiLim/2026-12-21/lr1_8_2.59_34064.8271.txt
 LiLim,800,lr1_8_3,2024-02-02,44,29223.0998,NVIDIA,NVIDIA,best_known_solutions/LiLim/2024-02-02/lr1_8_3.44_29223.0998.txt
 LiLim,800,lr1_8_4,2021-12-21,25,20675.6955,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr1_8_4.25_20675.6955.txt
-LiLim,800,lr1_8_5,2021-12-21,48,39809.6803,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr1_8_5.48_39809.6803.txt
+LiLim,800,lr1_8_5,2026-12-29,47,42272.4282,DENSO,DENSO,best_known_solutions/LiLim/2026-12-29/lr1_8_5.47_42272.4282.txt
 LiLim,800,lr1_8_6,2021-12-21,38,36244.9032,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr1_8_6.38_36244.9032.txt
 LiLim,800,lr1_8_7,2021-12-21,30,27078.0889,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr1_8_7.30_27078.0889.txt
 LiLim,800,lr1_8_8,2021-12-21,19,20705.4512,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr1_8_8.19_20705.4512.txt
@@ -324,7 +324,7 @@ LiLim,1000,lr1_10_6,2024-02-02,46,51058.5279,NVIDIA,NVIDIA,best_known_solutions/
 LiLim,1000,lr1_10_7,2021-06-12,35,38563.1965,HW,HW,best_known_solutions/LiLim/2021-06-12/lr1_10_7.35_38563.1965.txt
 LiLim,1000,lr1_10_8,2021-12-21,24,29613.2681,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr1_10_8.24_29613.2681.txt
 LiLim,1000,lr1_10_9,2021-12-21,47,54582.2490,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr1_10_9.47_54582.2490.txt
-LiLim,1000,lr1_10_10,2021-12-21,38,45510.7058,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr1_10_10.38_45510.7058.txt
+LiLim,1000,lr1_10_10,2026-12-29,37,48392.4109,DENSO,DENSO,best_known_solutions/LiLim/2026-12-29/lr1_10_10.37_48392.4109.txt
 LiLim,1000,lr2_10_1,2021-12-21,17,62859.2910,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr2_10_1.17_62859.2910.txt
 LiLim,1000,lr2_10_2,2021-04-26,14,51357.3044,SCR,SCR,best_known_solutions/LiLim/2021-04-26/lr2_10_2.14_51357.3044.txt
 LiLim,1000,lr2_10_3,2021-12-21,10,42908.3328,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lr2_10_3.10_42908.3328.txt
@@ -555,13 +555,13 @@ GehringHomberger,800,c2_8_9,2018-01-08,23,11592.5230,Q,Q,best_known_solutions/Ge
 GehringHomberger,800,c2_8_10,2016-07-08,23,10977.3573,Q,Q,best_known_solutions/GehringHomberger/2016-07-08/c2_8_10.23_10977.3573.txt
 GehringHomberger,800,r1_8_1,2021-12-20,80,36767.9236,SCR,SCR,best_known_solutions/GehringHomberger/2021-12-20/r1_8_1.80_36767.9236.txt
 GehringHomberger,800,r1_8_2,2021-12-20,72,32313.1695,SCR,SCR,best_known_solutions/GehringHomberger/2021-12-20/r1_8_2.72_32313.1695.txt
-GehringHomberger,800,r1_8_3,2021-12-20,72,29338.9680,SCR,SCR,best_known_solutions/GehringHomberger/2021-12-20/r1_8_3.72_29338.9680.txt
+GehringHomberger,800,r1_8_3,2026-12-29,72,29338.7244,B,B,best_known_solutions/GehringHomberger/2026-12-29/r1_8_3.72_29338.7244.txt
 GehringHomberger,800,r1_8_4,2021-12-20,72,27769.1909,SCR,SCR,best_known_solutions/GehringHomberger/2021-12-20/r1_8_4.72_27769.1909.txt
 GehringHomberger,800,r1_8_5,2021-12-20,72,33529.0758,SCR,SCR,best_known_solutions/GehringHomberger/2021-12-20/r1_8_5.72_33529.0758.txt
-GehringHomberger,800,r1_8_6,2026-12-27,72,30896.5357,B,B,best_known_solutions/GehringHomberger/2026-12-27/r1_8_6.72_30896.5357.txt
+GehringHomberger,800,r1_8_6,2026-12-29,72,30891.4382,B,B,best_known_solutions/GehringHomberger/2026-12-29/r1_8_6.72_30891.4382.txt
 GehringHomberger,800,r1_8_7,2021-12-20,72,28823.7589,SCR,SCR,best_known_solutions/GehringHomberger/2021-12-20/r1_8_7.72_28823.7589.txt
 GehringHomberger,800,r1_8_8,2026-12-27,72,27637.7950,B,B,best_known_solutions/GehringHomberger/2026-12-27/r1_8_8.72_27637.7950.txt
-GehringHomberger,800,r1_8_9,2021-12-20,72,32293.4606,SCR,SCR,best_known_solutions/GehringHomberger/2021-12-20/r1_8_9.72_32293.4606.txt
+GehringHomberger,800,r1_8_9,2026-12-29,72,32280.2498,B,B,best_known_solutions/GehringHomberger/2026-12-29/r1_8_9.72_32280.2498.txt
 GehringHomberger,800,r1_8_10,2020-02-01,72,30952.7654,SCR,SCR,best_known_solutions/GehringHomberger/2020-02-01/r1_8_10.72_30952.7654.txt
 GehringHomberger,800,r2_8_1,2018-03-01,15,28112.3572,SCR,SCR,best_known_solutions/GehringHomberger/2018-03-01/r2_8_1.15_28112.3572.txt
 GehringHomberger,800,r2_8_2,2009-01-01,15,22795.7852,NBD,CAINIAO,best_known_solutions/GehringHomberger/2009-01-01/r2_8_2.15_22795.7852.txt
@@ -638,7 +638,7 @@ GehringHomberger,1000,rc1_10_2,2019-05-01,90,43718.8449,SCR,SCR,best_known_solut
 GehringHomberger,1000,rc1_10_3,2024-02-02,90,42146.7949,NVIDIA,NVIDIA,best_known_solutions/GehringHomberger/2024-02-02/rc1_10_3.90_42146.7949.txt
 GehringHomberger,1000,rc1_10_4,2024-02-02,90,41391.1831,NVIDIA,NVIDIA,best_known_solutions/GehringHomberger/2024-02-02/rc1_10_4.90_41391.1831.txt
 GehringHomberger,1000,rc1_10_5,2019-06-08,90,45069.3748,SCR,SCR,best_known_solutions/GehringHomberger/2019-06-08/rc1_10_5.90_45069.3748.txt
-GehringHomberger,1000,rc1_10_6,2026-10-24,90,44936.3494,ISCT,ISCT,best_known_solutions/GehringHomberger/2026-10-24/rc1_10_6.90_44936.3494.txt
+GehringHomberger,1000,rc1_10_6,2026-12-29,90,44927.6615,B,B,best_known_solutions/GehringHomberger/2026-12-29/rc1_10_6.90_44927.6615.txt
 GehringHomberger,1000,rc1_10_7,2026-10-24,90,44456.6658,ISCT,ISCT,best_known_solutions/GehringHomberger/2026-10-24/rc1_10_7.90_44456.6658.txt
 GehringHomberger,1000,rc1_10_8,2020-02-01,90,43956.9138,SCR,SCR,best_known_solutions/GehringHomberger/2020-02-01/rc1_10_8.90_43956.9138.txt
 GehringHomberger,1000,rc1_10_9,2021-12-20,90,43897.2132,SCR,SCR,best_known_solutions/GehringHomberger/2021-12-20/rc1_10_9.90_43897.2132.txt

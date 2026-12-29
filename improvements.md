@@ -1,3 +1,14 @@
+## 2026-12-29 (6 new)
+### Gehring-Homberger (4 new)
+#### B (4 new):
+1. `r1_8_3` from [29338.968](best_known_solutions/GehringHomberger/2021-12-20/r1_8_3.72_29338.9680.txt) to [29338.7244](best_known_solutions/GehringHomberger/2026-12-29/r1_8_3.72_29338.7244.txt) after 1835 days, beating SCR by -0.2436 (by -0.0008%).
+1. `r1_8_6` from [30896.5357](best_known_solutions/GehringHomberger/2026-12-27/r1_8_6.72_30896.5357.txt) to [30891.4382](best_known_solutions/GehringHomberger/2026-12-29/r1_8_6.72_30891.4382.txt) after 2 days, beating B by -5.0975 (by -0.0165%).
+1. `r1_8_9` from [32293.4606](best_known_solutions/GehringHomberger/2021-12-20/r1_8_9.72_32293.4606.txt) to [32280.2498](best_known_solutions/GehringHomberger/2026-12-29/r1_8_9.72_32280.2498.txt) after 1835 days, beating SCR by -13.2108 (by -0.0409%).
+1. `rc1_10_6` from [44936.3494](best_known_solutions/GehringHomberger/2026-10-24/rc1_10_6.90_44936.3494.txt) to [44927.6615](best_known_solutions/GehringHomberger/2026-12-29/rc1_10_6.90_44927.6615.txt) after 66 days, beating ISCT by -8.6879 (by -0.0193%).
+### Li&Lim (2 new)
+#### DENSO (2 new):
+1. `lr1_8_5` from [48](best_known_solutions/LiLim/2021-12-21/lr1_8_5.48_39809.6803.txt) to [47](best_known_solutions/LiLim/2026-12-29/lr1_8_5.47_42272.4282.txt) after 1834 days, beating SCR by -1 (by -2.0833%).
+1. `lr1_10_10` from [38](best_known_solutions/LiLim/2021-12-21/lr1_10_10.38_45510.7058.txt) to [37](best_known_solutions/LiLim/2026-12-29/lr1_10_10.37_48392.4109.txt) after 1834 days, beating SCR by -1 (by -2.6316%).
 ## 2026-12-27 (8 new)
 ### Gehring-Homberger (8 new)
 #### B (8 new):

@@ -344,7 +344,7 @@ lr1_8_1 | 80 | [39291.3198](best_known_solutions/LiLim/2018-04-06/lr1_8_1.80_392
 lr1_8_2 | 59 | [34064.8271](best_known_solutions/LiLim/2026-12-21/lr1_8_2.59_34064.8271.txt) | 2026-12-21 | DENSO | 
 lr1_8_3 | 44 | [29223.0998](best_known_solutions/LiLim/2024-02-02/lr1_8_3.44_29223.0998.txt) | 2024-02-02 | NVIDIA | 
 lr1_8_4 | 25 | [20675.6955](best_known_solutions/LiLim/2021-12-21/lr1_8_4.25_20675.6955.txt) | 2021-12-21 | SCR | 
-lr1_8_5 | 48 | [39809.6803](best_known_solutions/LiLim/2021-12-21/lr1_8_5.48_39809.6803.txt) | 2021-12-21 | SCR | 
+lr1_8_5 | 47 | [42272.4282](best_known_solutions/LiLim/2026-12-29/lr1_8_5.47_42272.4282.txt) | 2026-12-29 | DENSO | 
 lr1_8_6 | 38 | [36244.9032](best_known_solutions/LiLim/2021-12-21/lr1_8_6.38_36244.9032.txt) | 2021-12-21 | SCR | 
 lr1_8_7 | 30 | [27078.0889](best_known_solutions/LiLim/2021-12-21/lr1_8_7.30_27078.0889.txt) | 2021-12-21 | SCR | 
 lr1_8_8 | 19 | [20705.4512](best_known_solutions/LiLim/2021-12-21/lr1_8_8.19_20705.4512.txt) | 2021-12-21 | SCR | 
@@ -428,7 +428,7 @@ lr1_10_6 | 46 | [51058.5279](best_known_solutions/LiLim/2024-02-02/lr1_10_6.46_5
 lr1_10_7 | 35 | [38563.1965](best_known_solutions/LiLim/2021-06-12/lr1_10_7.35_38563.1965.txt) | 2021-06-12 | HW | 
 lr1_10_8 | 24 | [29613.2681](best_known_solutions/LiLim/2021-12-21/lr1_10_8.24_29613.2681.txt) | 2021-12-21 | SCR | 
 lr1_10_9 | 47 | [54582.2490](best_known_solutions/LiLim/2021-12-21/lr1_10_9.47_54582.2490.txt) | 2021-12-21 | SCR | 
-lr1_10_10 | 38 | [45510.7058](best_known_solutions/LiLim/2021-12-21/lr1_10_10.38_45510.7058.txt) | 2021-12-21 | SCR | 
+lr1_10_10 | 37 | [48392.4109](best_known_solutions/LiLim/2026-12-29/lr1_10_10.37_48392.4109.txt) | 2026-12-29 | DENSO | 
 
 instance | routes | distance | when | who | notes
 :---: | :---: | :---: | :---: | :---: | :---:
@@ -736,13 +736,13 @@ instance | routes | distance | when | who | notes
 :---: | :---: | :---: | :---: | :---: | :---:
 r1_8_1 | 80 | [36767.9236](best_known_solutions/GehringHomberger/2021-12-20/r1_8_1.80_36767.9236.txt) | 2021-12-20 | SCR | 
 r1_8_2 | 72 | [32313.1695](best_known_solutions/GehringHomberger/2021-12-20/r1_8_2.72_32313.1695.txt) | 2021-12-20 | SCR | 
-r1_8_3 | 72 | [29338.9680](best_known_solutions/GehringHomberger/2021-12-20/r1_8_3.72_29338.9680.txt) | 2021-12-20 | SCR | 
+r1_8_3 | 72 | [29338.7244](best_known_solutions/GehringHomberger/2026-12-29/r1_8_3.72_29338.7244.txt) | 2026-12-29 | B | 
 r1_8_4 | 72 | [27769.1909](best_known_solutions/GehringHomberger/2021-12-20/r1_8_4.72_27769.1909.txt) | 2021-12-20 | SCR | 
 r1_8_5 | 72 | [33529.0758](best_known_solutions/GehringHomberger/2021-12-20/r1_8_5.72_33529.0758.txt) | 2021-12-20 | SCR | 
-r1_8_6 | 72 | [30896.5357](best_known_solutions/GehringHomberger/2026-12-27/r1_8_6.72_30896.5357.txt) | 2026-12-27 | B | 
+r1_8_6 | 72 | [30891.4382](best_known_solutions/GehringHomberger/2026-12-29/r1_8_6.72_30891.4382.txt) | 2026-12-29 | B | 
 r1_8_7 | 72 | [28823.7589](best_known_solutions/GehringHomberger/2021-12-20/r1_8_7.72_28823.7589.txt) | 2021-12-20 | SCR | 
 r1_8_8 | 72 | [27637.7950](best_known_solutions/GehringHomberger/2026-12-27/r1_8_8.72_27637.7950.txt) | 2026-12-27 | B | 
-r1_8_9 | 72 | [32293.4606](best_known_solutions/GehringHomberger/2021-12-20/r1_8_9.72_32293.4606.txt) | 2021-12-20 | SCR | 
+r1_8_9 | 72 | [32280.2498](best_known_solutions/GehringHomberger/2026-12-29/r1_8_9.72_32280.2498.txt) | 2026-12-29 | B | 
 r1_8_10 | 72 | [30952.7654](best_known_solutions/GehringHomberger/2020-02-01/r1_8_10.72_30952.7654.txt) | 2020-02-01 | SCR | 
 
 instance | routes | distance | when | who | notes
@@ -844,7 +844,7 @@ rc1_10_2 | 90 | [43718.8449](best_known_solutions/GehringHomberger/2019-05-01/rc
 rc1_10_3 | 90 | [42146.7949](best_known_solutions/GehringHomberger/2024-02-02/rc1_10_3.90_42146.7949.txt) | 2024-02-02 | NVIDIA | 
 rc1_10_4 | 90 | [41391.1831](best_known_solutions/GehringHomberger/2024-02-02/rc1_10_4.90_41391.1831.txt) | 2024-02-02 | NVIDIA | 
 rc1_10_5 | 90 | [45069.3748](best_known_solutions/GehringHomberger/2019-06-08/rc1_10_5.90_45069.3748.txt) | 2019-06-08 | SCR | 
-rc1_10_6 | 90 | [44936.3494](best_known_solutions/GehringHomberger/2026-10-24/rc1_10_6.90_44936.3494.txt) | 2026-10-24 | ISCT | 
+rc1_10_6 | 90 | [44927.6615](best_known_solutions/GehringHomberger/2026-12-29/rc1_10_6.90_44927.6615.txt) | 2026-12-29 | B | 
 rc1_10_7 | 90 | [44456.6658](best_known_solutions/GehringHomberger/2026-10-24/rc1_10_7.90_44456.6658.txt) | 2026-10-24 | ISCT | 
 rc1_10_8 | 90 | [43956.9138](best_known_solutions/GehringHomberger/2020-02-01/rc1_10_8.90_43956.9138.txt) | 2020-02-01 | SCR | 
 rc1_10_9 | 90 | [43897.2132](best_known_solutions/GehringHomberger/2021-12-20/rc1_10_9.90_43897.2132.txt) | 2021-12-20 | SCR | 
