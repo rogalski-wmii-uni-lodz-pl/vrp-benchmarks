@@ -302,7 +302,7 @@ LiLim,1000,lc1_10_4,2021-12-21,72,37782.1652,SCR,SCR,best_known_solutions/LiLim/
 LiLim,1000,lc1_10_5,2003-08-10,100,42477.4137,SAM::OPT,SAM::OPT,best_known_solutions/LiLim/2003-08-10/lc1_10_5.100_42477.4137.txt
 LiLim,1000,lc1_10_6,2003-08-11,101,42838.3948,SAM::OPT,SAM::OPT,best_known_solutions/LiLim/2003-08-11/lc1_10_6.101_42838.3948.txt
 LiLim,1000,lc1_10_7,2003-01-01,100,42854.9853,TS,SAM::OPT,best_known_solutions/LiLim/2003-01-01/lc1_10_7.100_42854.9853.txt
-LiLim,1000,lc1_10_8,2018-03-31,98,42949.5645,Shobb,Shobb,best_known_solutions/LiLim/2018-03-31/lc1_10_8.98_42949.5645.txt
+LiLim,1000,lc1_10_8,2026-12-29,97,45018.1435,DENSO,DENSO,best_known_solutions/LiLim/2026-12-29/lc1_10_8.97_45018.1435.txt
 LiLim,1000,lc1_10_9,2021-12-21,90,43564.0149,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lc1_10_9.90_43564.0149.txt
 LiLim,1000,lc1_10_10,2021-12-21,86,42929.1538,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lc1_10_10.86_42929.1538.txt
 LiLim,1000,lc2_10_1,2003-01-01,30,16879.2419,TS,SAM::OPT,best_known_solutions/LiLim/2003-01-01/lc2_10_1.30_16879.2419.txt
@@ -311,7 +311,7 @@ LiLim,1000,lc2_10_3,2021-12-21,29,19299.4838,SCR,SCR,best_known_solutions/LiLim/
 LiLim,1000,lc2_10_4,2019-11-06,29,17886.9744,SCR,SCR,best_known_solutions/LiLim/2019-11-06/lc2_10_4.29_17886.9744.txt
 LiLim,1000,lc2_10_5,2005-02-25,31,17137.5280,RP2,K,best_known_solutions/LiLim/2005-02-25/lc2_10_5.31_17137.528.txt
 LiLim,1000,lc2_10_6,2021-12-21,30,19387.7458,SCR,SCR,best_known_solutions/LiLim/2021-12-21/lc2_10_6.30_19387.7458.txt
-LiLim,1000,lc2_10_7,2019-11-06,31,18389.3693,SCR,SCR,best_known_solutions/LiLim/2019-11-06/lc2_10_7.31_18389.3693.txt
+LiLim,1000,lc2_10_7,2026-12-29,30,22311.0959,DENSO,DENSO,best_known_solutions/LiLim/2026-12-29/lc2_10_7.30_22311.0959.txt
 LiLim,1000,lc2_10_8,2019-01-30,30,17015.0291,SB,SB,best_known_solutions/LiLim/2019-01-30/lc2_10_8.30_17015.0291.txt
 LiLim,1000,lc2_10_9,2019-11-06,30,18225.3026,SCR,SCR,best_known_solutions/LiLim/2019-11-06/lc2_10_9.30_18225.3026.txt
 LiLim,1000,lc2_10_10,2019-11-06,29,17043.6421,SCR,SCR,best_known_solutions/LiLim/2019-11-06/lc2_10_10.29_17043.6421.txt

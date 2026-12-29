@@ -400,7 +400,7 @@ lc1_10_4 | 72 | [37782.1652](best_known_solutions/LiLim/2021-12-21/lc1_10_4.72_3
 lc1_10_5 | 100 | [42477.4137](best_known_solutions/LiLim/2003-08-10/lc1_10_5.100_42477.4137.txt) | 2003-08-10 | SAM::OPT | 
 lc1_10_6 | 101 | [42838.3948](best_known_solutions/LiLim/2003-08-11/lc1_10_6.101_42838.3948.txt) | 2003-08-11 | SAM::OPT | 
 lc1_10_7 | 100 | [42854.9853](best_known_solutions/LiLim/2003-01-01/lc1_10_7.100_42854.9853.txt) | 2003-01-01 | TS | contributed by SAM::OPT
-lc1_10_8 | 98 | [42949.5645](best_known_solutions/LiLim/2018-03-31/lc1_10_8.98_42949.5645.txt) | 2018-03-31 | Shobb | 
+lc1_10_8 | 97 | [45018.1435](best_known_solutions/LiLim/2026-12-29/lc1_10_8.97_45018.1435.txt) | 2026-12-29 | DENSO | 
 lc1_10_9 | 90 | [43564.0149](best_known_solutions/LiLim/2021-12-21/lc1_10_9.90_43564.0149.txt) | 2021-12-21 | SCR | 
 lc1_10_10 | 86 | [42929.1538](best_known_solutions/LiLim/2021-12-21/lc1_10_10.86_42929.1538.txt) | 2021-12-21 | SCR | 
 
@@ -412,7 +412,7 @@ lc2_10_3 | 29 | [19299.4838](best_known_solutions/LiLim/2021-12-21/lc2_10_3.29_1
 lc2_10_4 | 29 | [17886.9744](best_known_solutions/LiLim/2019-11-06/lc2_10_4.29_17886.9744.txt) | 2019-11-06 | SCR | 
 lc2_10_5 | 31 | [17137.5280](best_known_solutions/LiLim/2005-02-25/lc2_10_5.31_17137.528.txt) | 2005-02-25 | RP2 | contributed by K
 lc2_10_6 | 30 | [19387.7458](best_known_solutions/LiLim/2021-12-21/lc2_10_6.30_19387.7458.txt) | 2021-12-21 | SCR | 
-lc2_10_7 | 31 | [18389.3693](best_known_solutions/LiLim/2019-11-06/lc2_10_7.31_18389.3693.txt) | 2019-11-06 | SCR | 
+lc2_10_7 | 30 | [22311.0959](best_known_solutions/LiLim/2026-12-29/lc2_10_7.30_22311.0959.txt) | 2026-12-29 | DENSO | 
 lc2_10_8 | 30 | [17015.0291](best_known_solutions/LiLim/2019-01-30/lc2_10_8.30_17015.0291.txt) | 2019-01-30 | SB | 
 lc2_10_9 | 30 | [18225.3026](best_known_solutions/LiLim/2019-11-06/lc2_10_9.30_18225.3026.txt) | 2019-11-06 | SCR | 
 lc2_10_10 | 29 | [17043.6421](best_known_solutions/LiLim/2019-11-06/lc2_10_10.29_17043.6421.txt) | 2019-11-06 | SCR | 
