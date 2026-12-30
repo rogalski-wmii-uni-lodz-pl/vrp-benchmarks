@@ -435,7 +435,7 @@ instance | routes | distance | when | who | notes
 lr2_10_1 | 17 | [62859.2910](best_known_solutions/LiLim/2021-12-21/lr2_10_1.17_62859.2910.txt) | 2021-12-21 | SCR | 
 lr2_10_2 | 14 | [51357.3044](best_known_solutions/LiLim/2021-04-26/lr2_10_2.14_51357.3044.txt) | 2021-04-26 | SCR | 
 lr2_10_3 | 10 | [42908.3328](best_known_solutions/LiLim/2021-12-21/lr2_10_3.10_42908.3328.txt) | 2021-12-21 | SCR | 
-lr2_10_4 | 8 | [26595.3914](best_known_solutions/LiLim/2021-04-26/lr2_10_4.8_26595.3914.txt) | 2021-04-26 | SCR | 
+lr2_10_4 | 8 | [26593.5523](best_known_solutions/LiLim/2026-12-30/lr2_10_4.8_26593.5523.txt) | 2026-12-30 | DENSO | 
 lr2_10_5 | 13 | [54951.1206](best_known_solutions/LiLim/2024-02-02/lr2_10_5.13_54951.1206.txt) | 2024-02-02 | NVIDIA | 
 lr2_10_6 | 11 | [46253.3748](best_known_solutions/LiLim/2021-12-21/lr2_10_6.11_46253.3748.txt) | 2021-12-21 | SCR | 
 lr2_10_7 | 8 | [39648.5445](best_known_solutions/LiLim/2021-12-21/lr2_10_7.8_39648.5445.txt) | 2021-12-21 | SCR | 

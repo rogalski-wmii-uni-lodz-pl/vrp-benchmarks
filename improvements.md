@@ -1,3 +1,7 @@
+## 2026-12-30 (1 new)
+### Li&Lim (1 new)
+#### DENSO (1 new):
+1. `lr2_10_4` from [26595.3914](best_known_solutions/LiLim/2021-04-26/lr2_10_4.8_26595.3914.txt) to [26593.5523](best_known_solutions/LiLim/2026-12-30/lr2_10_4.8_26593.5523.txt) after 2074 days, beating SCR by -1.8391 (by -0.0069%).
 ## 2026-12-29 (8 new)
 ### Gehring-Homberger (4 new)
 #### B (4 new):

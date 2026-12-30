@@ -508,12 +508,10 @@
             "authors": "Akito Aichi, Akira Miki, Masaaki Hirose, Hirotaka Irie",
             "reference": "DENSO Obtained by re-optimization from the previously published solution SCR (19-Dec-21, 38 / 45510.71)."
         },
-
         {
             "authors": "Akito Aichi, Akira Miki, Masaaki Hirose, Hirotaka Irie",
             "reference": "DENSO Obtained by re-optimization from the previously published solution SCR (19-Dec-21, 48 / 39809.68)."
         },
-
         {
             "authors": "Akito Aichi, Akira Miki, Masaaki Hirose, Hirotaka Irie",
             "reference": "DENSO Obtained by re-optimization from the previously published solution Shobb (31-Mar-18, 98 / 42949.56)."
@@ -521,6 +519,10 @@
         {
             "authors": "Akito Aichi, Akira Miki, Masaaki Hirose, Hirotaka Irie",
             "reference": "DENSO Obtained by re-optimization from the previously published solution SCR (05-Nov-19, 31 / 18389.37)."
+        },
+        {
+            "authors": "Akito Aichi, Akira Miki, Masaaki Hirose, Hirotaka Irie",
+            "reference": "DENSO Obtained by re-optimization from the previously published solution SCR (22-Apr-21, 8 / 26595.39)."
         }
     ],
     "B": [
